@@ -1,8 +1,7 @@
 {
-    "name": "NexusWeb3 Security API",
-    "description": "AI-powered Web3 security analysis — contract audits, DeFi attack surface mapping, exploit PoC
-  generation, fuzzing, vulnerability patterns, and risk scoring. Pay per call with USDC via x402.",
-    "logoUrl": "/logos/nexusweb3.png",
-    "websiteUrl": "https://nexusweb3dev.github.io/",
-    "category": "Services/Endpoints"
-  }
+  "name": "NexusWeb3 Security API",
+  "category": "Services/Endpoints",
+  "logoUrl": "/logos/nexusweb3.svg",
+  "description": "AI-powered Web3 security analysis paid per call in USDC via x402: Solidity audits (Slither, Mythril, AI review), DeFi attack-surface mapping, Foundry exploit PoC generation, fuzz targets, vulnerability pattern matching, protocol intel and contract risk scoring.",
+  "websiteUrl": "https://nexusweb3dev.github.io/"
+}
